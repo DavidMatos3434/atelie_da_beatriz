@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "Ateliê da Beatriz"
+version = "1.0.0"
+id = "artifacts/atelier-beatriz"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 23546
+
+[services.development]
+run = "pnpm --filter @workspace/atelier-beatriz run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/atelier-beatriz", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/atelier-beatriz", "run", "serve" ]
+
+[services.env]
+PORT = "23546"
+BASE_PATH = "/"

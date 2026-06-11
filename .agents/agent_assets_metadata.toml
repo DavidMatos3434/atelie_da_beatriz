@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "lJsyd3WkbZxruo7Ry_W_7"
+uri = "file://artifacts/atelier-beatriz/assets/images/icon.png"
+type = "image"
+title = "atelier_beatriz_icon"
+
+[[generated]]
+id = "jQaPyfD05LCpFEKwqdiMZ"
+uri = "file://artifacts/atelier-beatriz/assets/images/hero_banner.png"
+type = "image"
+title = "hero_banner"
+
+[[generated]]
+id = "BNilUSLuzkBn9QcHCh0PA"
+uri = "file://artifacts/atelier-beatriz/assets/images/product_amigurumi.png"
+type = "image"
+title = "product_amigurumi"
+
+[[generated]]
+id = "Hee45T8sEHYG-6gwkmq1y"
+uri = "file://artifacts/atelier-beatriz/assets/images/product_vestuario.png"
+type = "image"
+title = "product_vestuario"
+
+[[generated]]
+id = "3X5Qs_yHXS1QB3SotCsuW"
+uri = "file://artifacts/atelier-beatriz/assets/images/product_decoracao.png"
+type = "image"
+title = "product_decoracao"

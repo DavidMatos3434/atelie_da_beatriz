@@ -1,0 +1,307 @@
+Vou fornecer uma imagem do logótipo e branding da marca "Ateliê da Beatriz". Analisa essa imagem e utiliza-a como referência principal para:
+
+Paleta de cores
+Tipografia
+Estilo visual
+Elementos gráficos
+Identidade da marca
+
+Cria uma aplicação profissional de e-commerce para crochet e tricô artesanal chamada:
+
+Ateliê da Beatriz
+
+A aplicação deve ser multiplataforma:
+
+Android
+iOS
+Web (PWA)
+
+Utiliza:
+
+React Native
+Expo SDK mais recente
+TypeScript
+Expo Router
+NativeWind (TailwindCSS)
+Supabase
+PostgreSQL
+Supabase Auth
+Supabase Storage
+React Query (TanStack Query)
+Zustand para gestão de estado
+React Hook Form
+Zod Validation
+IDENTIDADE VISUAL
+
+Analisa a imagem enviada.
+
+O design deve transmitir:
+
+Artesanato
+Elegância
+Conforto
+Exclusividade
+Trabalho manual
+Feminilidade sofisticada
+
+Usa:
+
+tons creme
+bege
+castanho claro
+verde seco
+terracota suave
+
+Criar interface semelhante a:
+
+Etsy
+Pinterest
+Boutique artesanal premium
+
+com foco em imagens grandes dos produtos.
+
+FUNCIONALIDADES PRINCIPAIS
+Autenticação
+
+Implementar:
+
+Login
+Registo
+Recuperação de password
+Login Google
+Login Apple (iOS)
+
+Integrado com Supabase Auth.
+
+Catálogo de Produtos
+
+Categorias:
+
+Vestuário
+Decoração
+Amigurumi
+Acessórios
+Bebé
+Personalizados
+
+Funcionalidades:
+
+pesquisa
+filtros
+ordenação
+favoritos
+partilha
+Página Produto
+
+Mostrar:
+
+galeria de imagens
+zoom
+descrição
+materiais utilizados
+tamanho
+tempo estimado de produção
+disponibilidade
+avaliações
+
+Botões:
+
+Adicionar ao Carrinho
+Adicionar aos Favoritos
+Pedir Personalização
+Sistema de Personalização
+
+Permitir:
+
+escolha de cores
+escolha de tamanho
+notas personalizadas
+
+Guardar na encomenda.
+
+Carrinho
+
+Mostrar:
+
+produtos
+quantidades
+subtotal
+portes
+total
+
+Permitir:
+
+remover
+editar quantidade
+guardar para mais tarde
+Checkout
+
+Preparar integração para:
+
+Stripe
+MB Way
+Multibanco
+PayPal
+
+Criar apenas a estrutura visual e serviços preparados.
+
+Área Cliente
+
+Mostrar:
+
+perfil
+moradas
+histórico de encomendas
+estado das encomendas
+favoritos
+Chat WhatsApp
+
+Botão flutuante em todas as páginas:
+
+"Falar com a Beatriz"
+
+Abrir WhatsApp diretamente.
+
+PAINEL ADMINISTRADOR
+
+Criar área protegida para administradores.
+
+Gestão completa de:
+
+Produtos
+Categorias
+Encomendas
+Clientes
+Cupões
+Destaques da página inicial
+
+Permitir:
+
+upload de imagens para Supabase Storage
+ativar/desativar produtos
+alterar preços
+BASE DE DADOS SUPABASE
+
+Criar schema PostgreSQL completo.
+
+Tabelas:
+
+profiles
+products
+product_images
+categories
+favorites
+cart_items
+orders
+order_items
+custom_requests
+reviews
+coupons
+addresses
+
+Incluir:
+
+foreign keys
+indexes
+Row Level Security (RLS)
+políticas de segurança
+
+Gerar SQL completo.
+
+SUPABASE
+
+Criar:
+
+/lib/supabase.ts
+
+Configurar:
+
+env:
+
+EXPO_PUBLIC_SUPABASE_URL=
+EXPO_PUBLIC_SUPABASE_ANON_KEY=
+
+Criar serviços:
+
+authService
+productService
+orderService
+storageService
+profileService
+ESTRUTURA DO PROJETO
+
+/src
+
+/app
+(auth)
+(tabs)
+admin
+
+/components
+/ui
+/products
+/cart
+/profile
+
+/hooks
+
+/services
+
+/store
+
+/types
+
+/constants
+
+/assets
+
+HOME PAGE
+
+Criar:
+
+Hero principal com imagem da marca
+Produtos em destaque
+Categorias
+Novidades
+Produtos mais vendidos
+
+Design inspirado em Etsy.
+
+DADOS MOCK
+
+Enquanto o Supabase não estiver ligado:
+
+Criar dados simulados.
+
+A aplicação deve funcionar completamente no Expo Go.
+
+RESPONSIVIDADE
+
+O layout deve adaptar-se automaticamente a:
+
+telemóveis
+tablets
+web
+CÓDIGO
+
+Gerar:
+
+código completo
+comentários importantes
+TypeScript tipado
+componentes reutilizáveis
+arquitetura escalável
+ENTREGA
+
+Gerar:
+
+Estrutura completa do projeto
+Dependências necessárias
+SQL do Supabase
+Configuração do Supabase
+Ecrãs principais
+Componentes reutilizáveis
+Navegação completa
+Dados mock
+Estado global
+Instruções de execução no Replit
