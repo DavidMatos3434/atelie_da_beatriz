@@ -39,10 +39,12 @@ export default function HomeScreen() {
     <View style={[styles.container, { backgroundColor: colors.background }]}>
       {/* Header */}
       <View style={[styles.header, { paddingTop: topPad + 12, backgroundColor: colors.background, borderBottomColor: colors.border }]}>
-        <View>
-          <Text style={[styles.brandSub, { color: colors.accent }]}>Ateliê da Beatriz</Text>
-          <Text style={[styles.brandName, { color: colors.foreground }]}>Crochê & Tricô</Text>
-        </View>
+        <Image
+          source={require("@/assets/images/logo.png")}
+          style={styles.logoImg}
+          tintColor={colors.foreground}
+          resizeMode="contain"
+        />
         <View style={styles.headerActions}>
           <Pressable onPress={() => router.push("/auth/login")} style={styles.headerBtn}>
             <Feather name="user" size={22} color={colors.foreground} />
@@ -205,8 +207,7 @@ const styles = StyleSheet.create({
     paddingBottom: 12,
     borderBottomWidth: 1,
   },
-  brandSub: { fontSize: 11, fontWeight: "600" as const, letterSpacing: 2, textTransform: "uppercase" },
-  brandName: { fontSize: 22, fontWeight: "700" as const, letterSpacing: -0.5 },
+  logoImg: { height: 52, width: 200 },
   headerActions: { flexDirection: "row", gap: 8 },
   headerBtn: { padding: 6, position: "relative" },
   cartBadge: {

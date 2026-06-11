@@ -3,6 +3,7 @@ import { useRouter } from "expo-router";
 import React, { useState } from "react";
 import {
   Alert,
+  Image,
   KeyboardAvoidingView,
   Platform,
   Pressable,
@@ -55,9 +56,12 @@ export default function RegisterScreen() {
         </Pressable>
 
         <View style={styles.logoArea}>
-          <View style={[styles.logoCircle, { backgroundColor: colors.highlight }]}>
-            <Feather name="heart" size={36} color={colors.accent} />
-          </View>
+          <Image
+            source={require("@/assets/images/logo.png")}
+            style={styles.logoImg}
+            tintColor={colors.foreground}
+            resizeMode="contain"
+          />
         </View>
 
         <Text style={[styles.title, { color: colors.foreground }]}>Criar conta</Text>
@@ -132,8 +136,8 @@ const styles = StyleSheet.create({
   container: { flex: 1 },
   scroll: { paddingHorizontal: 24, paddingBottom: 40 },
   backBtn: { marginBottom: 20, width: 40 },
-  logoArea: { alignItems: "center", marginBottom: 24 },
-  logoCircle: { width: 72, height: 72, borderRadius: 36, alignItems: "center", justifyContent: "center" },
+  logoArea: { alignItems: "center", marginBottom: 20 },
+  logoImg: { height: 90, width: 240 },
   title: { fontSize: 26, fontWeight: "700" as const, letterSpacing: -0.5, marginBottom: 6 },
   subtitle: { fontSize: 14, lineHeight: 20, marginBottom: 28 },
   form: { gap: 12 },

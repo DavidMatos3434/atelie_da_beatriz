@@ -55,11 +55,12 @@ export default function LoginScreen() {
 
         {/* Logo Area */}
         <View style={styles.logoArea}>
-          <View style={[styles.logoCircle, { backgroundColor: colors.highlight }]}>
-            <Feather name="scissors" size={36} color={colors.accent} />
-          </View>
-          <Text style={[styles.brandName, { color: colors.foreground }]}>Ateliê da Beatriz</Text>
-          <Text style={[styles.brandSub, { color: colors.mutedForeground }]}>Crochê & Tricô Artesanal</Text>
+          <Image
+            source={require("@/assets/images/logo.png")}
+            style={styles.logoImg}
+            tintColor={colors.foreground}
+            resizeMode="contain"
+          />
         </View>
 
         <Text style={[styles.title, { color: colors.foreground }]}>Bem-vinda de volta</Text>
@@ -148,10 +149,8 @@ const styles = StyleSheet.create({
   container: { flex: 1 },
   scroll: { paddingHorizontal: 24, paddingBottom: 40 },
   backBtn: { marginBottom: 20, width: 40 },
-  logoArea: { alignItems: "center", marginBottom: 32 },
-  logoCircle: { width: 80, height: 80, borderRadius: 40, alignItems: "center", justifyContent: "center", marginBottom: 12 },
-  brandName: { fontSize: 22, fontWeight: "700" as const, letterSpacing: -0.3 },
-  brandSub: { fontSize: 13, marginTop: 2 },
+  logoArea: { alignItems: "center", marginBottom: 28 },
+  logoImg: { height: 100, width: 260 },
   title: { fontSize: 26, fontWeight: "700" as const, letterSpacing: -0.5, marginBottom: 6 },
   subtitle: { fontSize: 14, lineHeight: 20, marginBottom: 28 },
   form: { gap: 12 },
